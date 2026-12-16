@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5054ccfdc0849f9d",
+        "id": "6ebdbd56fb87a714",
         "type": "tabs",
         "children": [
           {
-            "id": "9ed8058e6b2fe4d8",
+            "id": "2583e945033f679c",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/Drawing 2026-11-25 09.49.07.excalidraw.md"
+                "file": "Customers/BDA/Revisión diaria MQ (AS400).md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-11-25 09.49.07.excalidraw"
+              "icon": "lucide-file",
+              "title": "Revisión diaria MQ (AS400)"
             }
           }
         ]
@@ -181,7 +183,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "9ed8058e6b2fe4d8",
+  "active": "2583e945033f679c",
   "lastOpenFiles": [
     "Excalidraw/Drawing 2026-11-25 09.49.07.excalidraw.md",
     "Untitled.canvas",

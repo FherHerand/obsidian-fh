@@ -68,6 +68,7 @@ tags:
 
 * **Producción:**
 	* [Custom dashboard: Dash_JP_MQ_PRODBDA – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards/view;dashboardId=xoWQsJtnTnm9qVUJemsKtA?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
+	* [IBM i: IBM i @BDAPRODN.BDA – Infrastructure – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/physical/dashboard?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false&snapshotId=FTeO7sXRPRqupbM0sR8NPlMbKtU)
 * **Desarrollo:**
 	* [Custom dashboard: Dash_JP_MQ_DESABDA – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards/view;dashboardId=tXZSpNEVQEWkwQI2SmCc-g?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
 	* [IBM i: IBM i @BDADESA.BDA – Infrastructure – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/physical/dashboard?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false&snapshotId=KLEj1VHtCUMCftPxwpGS_Lxq7uM)
