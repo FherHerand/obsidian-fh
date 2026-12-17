@@ -26,9 +26,9 @@ tags:
 	| 27  | Listeners |
 	| 23  | Logs 📸 |
 	
-> **Ver Logs**
-> *Opción **5** para visualizar `AMQERR01.LOG`*
-> *Presionar tecla **b** para ir al final del archivo*
+> ***Logs**
+> *Opción **5** en `AMQERR01.LOG`* para visualizarlo
+> *Presionar tecla **b** para ir al final del archivo* y tomar captura
 
 > [!tip] Atajos de Navegación
 > * **Mostrar más teclas:** `Shift + Fn + F12` y `Shift + Fn + F11`
