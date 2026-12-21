@@ -27,7 +27,7 @@ tags:
 	| 23  | Logs 📸 |
 	
 > ***Logs**
-> *Opción **5** en `AMQERR01.LOG`* para visualizarlo
+> *Opción **5** en **AMQERR01.LOG** para visualizarlo
 > *Presionar tecla **b** para ir al final del archivo* y tomar captura
 
 > [!tip] Atajos de Navegación
@@ -40,13 +40,13 @@ tags:
 
 * Versión MQ 📸: `QMQM/DSPMQMVER`
 * Estado del sistema 📸: `WRKSYSSTS`
-* *[Aplica si hay un mensaje por "receptores diarios que pueden eliminarse"]*
+* *[Aplica si hay un mensaje de "receptores diarios que pueden eliminarse" en los logs]*
 	* Analizar Biblioteca del QM 📸:
 		```
 		DSPLIB QMBDA.TELL
 		WRKJRNA JRN(QMBDA.TELL/AMQAJRN) + Shift Fn* F3
 		```
-* *[CONT only]*
+* *[**CONTN** only]*
 	* Respaldo de Configuraciones y réplica activa📸: 
 		```
 		RUNQRY QRYFILE((MQBKBDA/QMQSC MQWED2))
@@ -63,8 +63,10 @@ tags:
 ## 3. Instana — Dashboards de consumo de Recursos
 
 > [!info] Configuración
-> Usar **TimeRange = 24h** según el ambiente a revisar.  
-> Dashboards: [Custom dashboards – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false) y [Explore – Infrastructure – Analytics – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/explore;group=\(\)~;type=ibmIOs;dataSource=infrastructure;groupBy=!~;tagFilterExpression=!~;order=\(by~label~direction~DESC\)~;query?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
+> Usar **TimeRange = 24h**.  
+> Dashboards:
+> - [Custom dashboards – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
+> - [Explore – Infrastructure – Analytics – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/explore;group=\(\)~;type=ibmIOs;dataSource=infrastructure;groupBy=!~;tagFilterExpression=!~;order=\(by~label~direction~DESC\)~;query?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
 
 * **Producción:**
 	* [Custom dashboard: Dash_JP_MQ_PRODBDA – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards/view;dashboardId=xoWQsJtnTnm9qVUJemsKtA?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
