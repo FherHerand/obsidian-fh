@@ -112,7 +112,7 @@ cd /u02/cdunix/etc/
 
 ---
 
-## 4. Consola CLI (`direct`)
+## 4. Consola CLI (direct)
 
 Exportar la variable de entorno obligatoria antes de ingresar a la consola:
 ```bash
@@ -134,7 +134,7 @@ quit;
 
 ---
 
-## 5. Configuración Secure+ (`spcli.sh`)
+## 5. Configuración Secure+ (spcli.sh)
 
 Acceso a la herramienta interactiva de Secure+:
 ```bash
@@ -142,7 +142,7 @@ cd /u02/cdunix/ndm/bin/
 ./spcli.sh
 ```
 
-### Comandos frecuentes en `spcli`:
+### Comandos frecuentes en spcli:
 ```text
 /* Modificar protocolo del cliente */
 update client protocol=disable;
@@ -156,7 +156,7 @@ quit;
 
 ---
 
-## 6. File Agent (`CDFA`)
+## 6. File Agent (CDFA)
 
 ### 6.1. Verificación de Estado
 ```bash
