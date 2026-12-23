@@ -88,7 +88,7 @@ mv PAIDCPORAFS02 PAIDCPORAFS02_BKP && mkdir -m 1775 PAIDCPORAFS02
 
 ## 3. Logs y Monitoreo
 
-### Monitoreo en Tiempo Real del Último Log Generado
+### 3.1 Monitoreo en Tiempo Real del Último Log Generado
 ```bash
 # Nodo 1
 LAST_FLOG=$(ls -t /u02/cdunix/work/PAIDCPORAFS01/S* | grep -v ".gz" | head -n 1)
@@ -104,7 +104,7 @@ echo "Monitoring: $LAST_FLOG"
 tail -f "$LAST_FLOG"
 ```
 
-### Versión del Producto
+### 3.2 Versión del Producto
 ```bash
 cd /u02/cdunix/etc/
 ./cdver
