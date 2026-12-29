@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
+                "file": "Customers/BDA/Revisión diaria MQ (AS400).md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,23 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sterling Connect Direct - Comandos"
-            }
-          },
-          {
-            "id": "2fc0b611530a38ea",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
+              "title": "Revisión diaria MQ (AS400)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -199,15 +186,15 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2fc0b611530a38ea",
+  "active": "2583e945033f679c",
   "lastOpenFiles": [
-    "Customers/BDA/Revisión diaria MQ (AS400).md",
-    "Excalidraw/Drawing 2026-11-25 09.49.07.excalidraw.md",
-    "Untitled.canvas",
-    "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
-    "Customers/ASSA/Ambiente Sterling.md",
-    "Untitled.base",
     "2026-11-13.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "Customers/BDA/Revisión diaria MQ (AS400).md",
+    "Customers/ASSA/Ambiente Sterling.md",
+    "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
+    "Excalidraw/Drawing 2026-11-25 09.49.07.excalidraw.md",
     "Customers/BDA/Reporte_BDA_Diario_MQ_12_11_2026 1.docx",
     "Customers/BDA/Reporte_BDA_Diario_MQ_12_11_2026.docx",
     "Red Hat Products/OpenShift/Comandos.md",
