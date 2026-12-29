@@ -8,9 +8,8 @@ tags:
   - as400
   - bda
 ---
-
 # Procedimiento
-📸: Siempre tomar nuevo screenshot con fecha/hora visible, para los otros 
+📸: Siempre tomar nuevo screenshot con fecha/hora visible
 
 ## 1. Revisión de MQ
 
@@ -65,7 +64,7 @@ tags:
 > [!info] Configuración
 > Usar **TimeRange = 24h**.  
 > Dashboards:
-> - [Custom dashboards – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
+> - [Custom dashboards – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards;query=MQ?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
 > - [Explore – Infrastructure – Analytics – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/explore;group=\(\)~;type=ibmIOs;dataSource=infrastructure;groupBy=!~;tagFilterExpression=!~;order=\(by~label~direction~DESC\)~;query?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
 
 * **Producción:**

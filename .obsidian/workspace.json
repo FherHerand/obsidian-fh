@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Customers/BDA/Revisión diaria MQ (AS400).md",
+                "file": "Customers/BDA/Revisión diaria WAS.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Revisión diaria MQ (AS400)"
+              "title": "Revisión diaria WAS"
             }
           }
         ]
@@ -188,10 +188,12 @@
   },
   "active": "2583e945033f679c",
   "lastOpenFiles": [
+    "Customers/BDA/Revisión diaria MQ (AS400).md",
+    "Customers/BDA/Revisión diaria WAS.md",
+    "Customers/BDA/Revisión diaria WAS (1).md",
     "2026-11-13.md",
     "Untitled.base",
     "Untitled.canvas",
-    "Customers/BDA/Revisión diaria MQ (AS400).md",
     "Customers/ASSA/Ambiente Sterling.md",
     "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
     "Excalidraw/Drawing 2026-11-25 09.49.07.excalidraw.md",
