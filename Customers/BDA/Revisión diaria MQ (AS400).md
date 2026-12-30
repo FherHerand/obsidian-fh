@@ -76,3 +76,18 @@ tags:
 * **Contingencia:**
 	* [Custom dashboard: Dash_FH_MQ_CONTNBDA – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards/view;dashboardId=ZBW-5rKuSqmCLXoIGSqEhw?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
 	* [IBM i: IBM i @BDACONTN.BDA – Infrastructure – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/physical/dashboard?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false&snapshotId=ABYrIFWLuyULlr0DZ-o8ZqdF8ZI)
+
+## 4. Replicación
+
+> [!info] Nota
+>Aplica solo para contingencia
+* *[**CONTN** only]*
+	* Respaldo de Configuraciones y réplica activa📸: 
+		```
+		RUNQRY QRYFILE((MQBKBDA/QMQSC MQWED2))
+		```
+	* Listar sincronización de respaldos 📸:
+		```
+		qsh
+		ls -ltr /QSYS.LIB/MQBKBDA.LIB/QMQSC.FILE
+		```
