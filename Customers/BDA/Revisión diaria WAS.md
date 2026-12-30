@@ -20,9 +20,9 @@ En cada consola, realizar las siguientes verificaciones:
   1. Navegar a ***Servers → Server Types → WebSphere application servers***
   2. Hacer clic en **server1** e ingresar a la pestaña **Runtime**
 - **Estado de las aplicaciones:**
-  1. Navegar a ****Applications → Application Types → WebSphere enterprise applications***
+  1. Navegar a ***Applications → Application Types → WebSphere enterprise applications***
 - **Orígenes de datos (Test Connection):**
-  1. Navegar a ****Resources → JDBC → Data sources***
+  1. Navegar a ***Resources → JDBC → Data sources***
   2. Seleccionar todos los DataSources, hacer clic en **Test connection** y confirmar que todas las pruebas resulten satisfactorias
 
 ---
@@ -45,18 +45,6 @@ Conectarse por **Escritorio Remoto (RDP)** a los servidores `10.91.50.230` (Prod
   2. Revisar la tabla *Summary of Administrative Events* (última hora, 24 horas y 7 días) para validar los contadores de **Critical**, **Error** y **Warning** a nivel de sistema operativo.
 - **Análisis de Logs de WAS:**
   1. Ejecutar el script de análisis de logs de WAS filtrado por la fecha actual (o revisar manualmente en `C:\Program Files\IBM\WebSphere\AppServer\profiles\AppSrv01\logs\server1\` y la carpeta `ffdc`).
-  2. Revisar el resumen por categoría:
-     * Errores JVM IBM
-     * Errores Generales
-     * Conexiones y Pool
-     * Warnings Relevantes
-     * OutOfMemory / StackOverflow
-     * Timeouts y Retrasos
-     * Hung Threads
-     * FFDC (First Failure)
-     * Transacciones y XA
-     * Clases y Librerías
-  3. Distinguir entre alertas conocidas (ej. tokens LTPA caducados `SECJ0371W` o avisos de `TLSv1` en Desarrollo) y errores críticos de aplicación.
 
 ---
 
