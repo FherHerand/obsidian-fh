@@ -11,7 +11,7 @@ tags:
 # Procedimiento
 📸: Siempre tomar nuevo screenshot con fecha/hora visible
 
-## 1. Revisión de MQ
+## 1. MQ
 
 * **Login > `wrkmqm`** 📸
 * **Opciones:**
@@ -35,7 +35,7 @@ tags:
 > * **Salir:** `Fn + F3`
 
 ---
-## Comandos del Sistema Operativo
+## 2. Sistema Operativo
 
 * Versión MQ 📸: `QMQM/DSPMQMVER`
 * Estado del sistema 📸: `WRKSYSSTS`
@@ -59,7 +59,7 @@ tags:
 * ~~Estado de discos 📸: `wrkdsksts` (o en QSH: `df -g`)~~
 
 ---
-## 3. Instana — Dashboards de consumo de Recursos
+## 3. Monitoreo en Instana
 
 > [!info] Configuración
 > Usar **TimeRange = 24h**.  
