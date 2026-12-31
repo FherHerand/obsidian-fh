@@ -11,10 +11,10 @@ tags:
 # Procedimiento
 📸: Siempre tomar nuevo screenshot con fecha/hora visible
 
-## 1. MQ
+## 1. QM
 
 * **Login > `wrkmqm`** 📸
-* **Opciones:**
+* **Opciones de QM:**
 
 	|Opción| Función  |
 	| --- | --- |
@@ -23,9 +23,9 @@ tags:
 	| 20  | Canales  |
 	| 22  | Trabajos 📸 |
 	| 27  | Listeners |
-	| 23  | Logs 📸 |
+	| 23  | Logs 📸 (ver Nota) |
 	
-> ***Logs**
+> [!info] Nota
 > *Opción **5** en **AMQERR01.LOG** para visualizarlo
 > *Presionar tecla **b** para ir al final del archivo* y tomar captura
 
@@ -55,9 +55,6 @@ tags:
 		qsh
 		ls -ltr /QSYS.LIB/MQBKBDA.LIB/QMQSC.FILE
 		```
-* ~~Escuchas a nivel de SO: `wrkmqmlsr`~~
-* ~~Estado de discos 📸: `wrkdsksts` (o en QSH: `df -g`)~~
-
 ---
 ## 3. Monitoreo en Instana
 
@@ -77,17 +74,19 @@ tags:
 	* [Custom dashboard: Dash_FH_MQ_CONTNBDA – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/customDashboards/view;dashboardId=ZBW-5rKuSqmCLXoIGSqEhw?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false)
 	* [IBM i: IBM i @BDACONTN.BDA – Infrastructure – Instana (gbmobs-bdapa)](https://gbmobs-bdapa.instana.io/#/physical/dashboard?timeline.ws=86400000&timeline.to&timeline.fm&timeline.ar=false&snapshotId=ABYrIFWLuyULlr0DZ-o8ZqdF8ZI)
 
-## 4. Replicación
+---
+## 4. Replicación (solo CONTN)
 
-> [!info] Nota
->Aplica solo para contingencia
-* *[**CONTN** only]*
-	* Respaldo de Configuraciones y réplica activa📸: 
-		```
-		RUNQRY QRYFILE((MQBKBDA/QMQSC MQWED2))
-		```
-	* Listar sincronización de respaldos 📸:
-		```
+- Listar sincronización de respaldos 📸:
+	```
 		qsh
 		ls -ltr /QSYS.LIB/MQBKBDA.LIB/QMQSC.FILE
-		```
+	```
+* Respaldo de Configuraciones y réplica activa📸: 
+	```
+		RUNQRY QRYFILE((MQBKBDA/QMQSC <filename>))
+	```
+> [!info] Nota
+>Para *\<filename\>* utilizar el nombre del archivo (sin extensión) más reciente del primer comando.
+>Por ejemplo: RUNQRY QRYFILE((MQBKBDA/QMQSC ***MQTUE1***))
+	
