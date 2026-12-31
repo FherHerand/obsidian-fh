@@ -4,24 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "6ebdbd56fb87a714",
+        "id": "83c303595a4ce315",
         "type": "tabs",
         "children": [
           {
-            "id": "2583e945033f679c",
+            "id": "414fef1512d97a6c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IBM Products/APIC/Issue por index en osinit job.md",
-                "mode": "source",
+                "file": "Customers/BDA/Revisión diaria MQ (AS400).md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Issue por index en osinit job"
+              "title": "Revisión diaria MQ (AS400)"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 263.1000061035156
   },
   "right": {
     "id": "e5043b2ced03ca3b",
@@ -186,17 +186,18 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2583e945033f679c",
+  "active": "414fef1512d97a6c",
   "lastOpenFiles": [
-    "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
-    "IBM Products/APIC/Issue por index en osinit job.md",
-    "Pasted image 20261230205744.png",
-    "Pasted image 20261230205740.png",
-    "Pasted image 20261230205720.png",
-    "Pasted image 20261230205712.png",
-    "Customers/BDA/Revisión diaria MQ (AS400).md",
-    "IBM Products/APIC",
     "Customers/BDA/Revisión diaria WAS.md",
+    "IBM Products/APIC/Issue por index en osinit job.md",
+    "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
+    "imgs/Pasted image 20261230205712.png",
+    "imgs",
+    "Customers/BDA/Revisión diaria MQ (AS400).md",
+    "imgs/Pasted image 20261230205744.png",
+    "imgs/Pasted image 20261230205740.png",
+    "imgs/Pasted image 20261230205720.png",
+    "IBM Products/APIC",
     "Customers/BDA/Revisión diaria WAS (1).md",
     "2026-11-13.md",
     "Untitled.base",
@@ -217,7 +218,6 @@
     "Customers/ASSA/Guía Operativa Sterling CD.md",
     "Customers/ASSA/Unconfirmed 291841.crdownload",
     "IBM Products/Sterling/Connect Direct/Unconfirmed 770302.crdownload",
-    "IBM Products",
     "Sin título.canvas",
     "Customers/BDA/Revisión Diaria MQ.md",
     "OpenShift/IPI/nota.md",

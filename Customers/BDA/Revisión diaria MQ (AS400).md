@@ -37,23 +37,13 @@ tags:
 ---
 ## 2. Sistema Operativo
 
-* Versión MQ 📸: `QMQM/DSPMQMVER`
+* ~~Versión MQ 📸: `QMQM/DSPMQMVER`~~
 * Estado del sistema 📸: `WRKSYSSTS`
 * *[Aplica si hay un mensaje de "receptores diarios que pueden eliminarse" en los logs]*
 	* Analizar Biblioteca del QM 📸:
 		```
 		DSPLIB QMBDA.TELL
 		WRKJRNA JRN(QMBDA.TELL/AMQAJRN) + Shift Fn* F3
-		```
-* *[**CONTN** only]*
-	* Respaldo de Configuraciones y réplica activa📸: 
-		```
-		RUNQRY QRYFILE((MQBKBDA/QMQSC MQWED2))
-		```
-	* Listar sincronización de respaldos 📸:
-		```
-		qsh
-		ls -ltr /QSYS.LIB/MQBKBDA.LIB/QMQSC.FILE
 		```
 ---
 ## 3. Monitoreo en Instana
