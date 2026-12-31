@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Customers/BDA/Revisión diaria MQ (AS400).md",
-                "mode": "preview",
+                "file": "IBM Products/APIC/Issue por index en osinit job.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Revisión diaria MQ (AS400)"
+              "title": "Issue por index en osinit job"
             }
           }
         ]
@@ -186,17 +186,22 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "030960b7274fc9f1",
+  "active": "2583e945033f679c",
   "lastOpenFiles": [
-    "IBM Products/Untitled",
-    "Customers/BDA/Revisión diaria WAS.md",
+    "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
+    "IBM Products/APIC/Issue por index en osinit job.md",
+    "Pasted image 20261230205744.png",
+    "Pasted image 20261230205740.png",
+    "Pasted image 20261230205720.png",
+    "Pasted image 20261230205712.png",
     "Customers/BDA/Revisión diaria MQ (AS400).md",
+    "IBM Products/APIC",
+    "Customers/BDA/Revisión diaria WAS.md",
     "Customers/BDA/Revisión diaria WAS (1).md",
     "2026-11-13.md",
     "Untitled.base",
     "Untitled.canvas",
     "Customers/ASSA/Ambiente Sterling.md",
-    "IBM Products/Sterling/Connect Direct/Sterling Connect Direct - Comandos.md",
     "Excalidraw/Drawing 2026-11-25 09.49.07.excalidraw.md",
     "Customers/BDA/Reporte_BDA_Diario_MQ_12_11_2026 1.docx",
     "Customers/BDA/Reporte_BDA_Diario_MQ_12_11_2026.docx",
@@ -214,7 +219,6 @@
     "IBM Products/Sterling/Connect Direct/Unconfirmed 770302.crdownload",
     "IBM Products",
     "Sin título.canvas",
-    "Customers/ASSA/Unconfirmed 266777.crdownload",
     "Customers/BDA/Revisión Diaria MQ.md",
     "OpenShift/IPI/nota.md",
     "OpenShift/IPI/Untitled.canvas",
